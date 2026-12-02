@@ -48,3 +48,8 @@ PLAN_SPRINTS_FULLEGACY.md
 
 # estado temporal del CLI de supabase (supabase link)
 supabase/.temp/
+
+# local tooling
+AGENTS.md
+CLAUDE.md
+.claude/
